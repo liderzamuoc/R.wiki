@@ -19,7 +19,7 @@ Además adjunto los siguientes archivos.
 
 1) PRA2_tipologia.rmd que contiene el codigo en R de la  practica 2 de la limpieza y el análisis de los datos, para probarlo directamente en R.(en este fichero se realizó toda la práctica)
 
-2) PRA2_tipologia.html, fichero donde se puede visualizar los resultados del estudio realizado en R sobre la práctica de la limpieza y el análisis de los datos del fichero churn.csv.
+2) PRA2_tipologia.html, fichero donde se puede visualizar los resultados del estudio realizado en R sobre la práctica de la limpieza y el análisis de los datos del archivo churn.csv.
 
 El proceso de exportación de los datos limpios en .csv; se lo ha realizado con la siguiente linea de comandos.
 write.csv(churn, "data_clean.csv")
