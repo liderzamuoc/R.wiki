@@ -7,7 +7,7 @@ DESCRIPCION DE LOS FICHEROS.
 
 Archivo README.MD donde consta una breve explicacion de la practica realizada.
 
-Archivo churn.csv, es el fichero original extraido de la pagina: https://data.world/earino/churn, es un conjunto de datos con el nombre que recoge datos de una empresa de telecomunicaciones y que permitirá ver a los clientes que han abandonado la compañia y quienes no.
+Archivo churn.csv, es el fichero original extraido de la pagina: https://data.world/earino/churn, es un conjunto de datos que recoge datos de una empresa de telecomunicaciones y que permitirá ver a los clientes que han abandonado la compañia y quienes no.
 
 Archivo data_clean.csv, es el fichero que contiene los datos finales analizados.
 
